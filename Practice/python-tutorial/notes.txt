@@ -1,0 +1,10 @@
+Datatype:
+    String
+    Integer
+    Float
+    Boolean
+
+Objects:
+    List
+    Dictionary
+    Set/Tuple
